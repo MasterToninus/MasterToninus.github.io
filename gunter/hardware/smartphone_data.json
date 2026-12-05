@@ -23,7 +23,7 @@
     "model": "OnePlus 3",
     "estimated_price_eur": 400,
     "price_label": "~400€",
-    "notes": "regalo Giusy",
+    "notes": "Regalo Giusy, sostituito a causa di problemi dello speaker.",
     "target_eur_per_year": 120
   },
   {
@@ -32,16 +32,16 @@
     "model": "OnePlus 8",
     "estimated_price_eur": 600,
     "price_label": "~600€",
-    "notes": "regalo Giusy",
+    "notes": "Regalo Giusy, sostituito a causa di problemi di batteria.",
     "target_eur_per_year": 120
   },
   {
-    "id": "oneplus-16",
-    "period": "",
-    "model": "OnePlus 16",
-    "estimated_price_eur": null,
-    "price_label": "",
-    "notes": "placeholder / modello futuro da confermare",
-    "target_eur_per_year": 120
+    "id": "nothing-phone-3",
+    "period": "November 2026",
+    "model": "Nothing Phone 3",
+    "estimated_price_eur": 500,
+    "price_label": "~500€",
+    "notes": "Smartphone attuale.",
+    "target_eur_per_year": 100
   }
 ]

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Reading Course on Lean (tentative) | Antonio Michele Miti</title>
+    <link rel="icon" href="../../img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../../src/style.css">
+    <link rel="stylesheet" href="../../src/darkmode.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+    <link href="https://fonts.googleapis.com/css?family=Comfortaa&amp;display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header>
+      <div id="header-container">
+        <label for="nav"></label>
+        <input id="nav" type="checkbox">
+        <a id="logo" class="course-title" href="">
+          Reading Course on Lean (tentative)
+        </a>
+        <nav>
+          <a href="../../index.php" title="Home" aria-label="Home"><i class="fa fa-1x fa-home" aria-hidden="true"></i></a>
+        </nav>
+      </div>
+    </header>
+
+    <div id="content">
+      <div id="content-container">
+        <main>
+          <div id="introduction">
+            <div id="desc">
+              <br>
+              A reading course on formalising mathematics with the
+              <a href="https://lean-lang.org/" target="_blank" rel="noopener">
+                Lean 4 proof assistant
+              </a>
+            </div>
+          </div>
+
+          <!-- Title Box -->
+          <div id="title-box">
+            <div id="description">
+              <table class="list">
+                <tr>
+                  <td class="right"><b>Reading Course</b></td>
+                </tr>
+                <tr>
+                  <td class="right">
+                    <b>Organisation</b>
+                    <ul>
+                      <li><a href="https://physmath.pages.math.cnrs.fr/">Réseau de recherche en physique mathématique</a> (Lyon group)</li>
+                      <li><a href="../../index.php">Antonio Michele Miti</a></li>
+                    </ul>
+                  </td>
+                </tr>
+              </table>
+            </div>
+            <div id="image">
+              <figure>
+                <a href="https://commons.wikimedia.org/wiki/File:Riemann_zeta_surface.png" target="_blank" rel="noopener">
+                  <img src="./riemann-zeta-surface.png" width="1110" height="814" alt="Three-dimensional plot of the Riemann zeta function showing its first two nontrivial zeros">
+                </a>
+                <figcaption>
+                  Riemann zeta function<br>
+                  SteJaes · <a href="https://commons.wikimedia.org/wiki/File:Riemann_zeta_surface.png">Wikimedia Commons</a>
+                  · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <!-- Venue -->
+          <div class="sec">
+            <table class="list">
+              <tr>
+                <td class="left"><b>Where:</b></td>
+                <td class="right">
+                  <a href="https://math.univ-lyon1.fr/icj/">Institut Camille Jordan</a>, Lyon<br>
+                  Bâtiment Jean Braconnier, Villeurbanne
+                </td>
+              </tr>
+              <tr>
+                <td class="left"><b>When:</b></td>
+                <td class="right">Starts in December 2026.</td>
+              </tr>
+              <tr>
+                <td class="left"><b>Contact:</b></td>
+                <td class="right"><a href="../../index.php#contacts">Antonio Michele Miti</a></td>
+              </tr>
+            </table>
+          </div>
+
+          <!-- References -->
+          <div class="sec">
+            <div class="sec-title">References</div>
+            <ol>
+              <li><a href="https://lean-lang.org/theorem_proving_in_lean4/"><i>Theorem Proving in Lean 4</i></a></li>
+              <li><a href="https://mathlib.org/">Mathlib</a>, the Lean mathematical library.</li>
+            </ol>
+          </div>
+
+          <!-- Setup -->
+          <div class="sec">
+            <div class="big-title shaded">Setup</div>
+            <p>
+              The <a href="https://lean-lang.org/install/">official Lean installation guide</a>
+              recommends installing Lean through VS Code and the Lean 4 extension.
+            </p>
+            <ul>
+              <li>
+                <strong>Install VS Code and Git.</strong>
+                <a href="https://code.visualstudio.com/download">Visual Studio Code</a> is the recommended editor.
+                <a href="https://git-scm.com/downloads">Git</a> is used to download project dependencies.
+                A command-line setup is also available in the
+                <a href="https://lean-lang.org/install/manual/">manual installation guide</a>.
+              </li>
+              <li>
+                <strong>Install Lean 4.</strong> Add the official
+                <a href="https://marketplace.visualstudio.com/items?itemName=leanprover.lean4">Lean 4 extension</a>
+                in VS Code and follow its Setup Guide. The guide sets up <code>elan</code>, which installs
+                and manages the Lean toolchain. The standard
+                <a href="https://lean-lang.org/doc/reference/latest/Build-Tools-and-Distribution/">Lean toolchain</a>
+                includes <code>lean</code> (the Lean compiler and proof checker), <code>lake</code>
+                (the build tool and package manager), and a C compiler for native builds.
+              </li>
+              <li>
+                <strong>Create a project with Mathlib.</strong> Open the VS Code Command Palette
+                (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> on Windows or Linux,
+                <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> on macOS) and select
+                <code>Lean 4: Project: Create Project Using Mathlib…</code>. Open the generated project
+                folder and wait for the Mathlib download to finish.
+              </li>
+              <li>
+                <strong>Check the installation.</strong> Create <code>Test.lean</code> in the project folder and paste in this code.
+                <pre><code>import Mathlib
+#eval 1 + 1</code></pre>
+                Place the cursor on <code>#eval</code>. Lean InfoView should show <code>2</code>.
+              </li>
+            </ul>
+          </div>
+
+          <!-- Syllabus -->
+          <div class="sec">
+            <div class="big-title shaded">Syllabus&nbsp;(TODO)</div>
+            <table class="list">
+              <tr>
+                <td class="left">
+                  <b><time datetime="2026-12-08">Tue 8 Dec 2026</time></b><br>
+                  <i class="fa fa-clock-o" aria-hidden="true"></i> 11:30 (CET)<br>
+                  <i class="fa fa-map-marker" aria-hidden="true"></i> Room 125 (Braconnier)
+                </td>
+                <td class="right">
+                  <b>Formalized mathematics and Lean</b><br>
+                  <a href="https://users.math.cas.cz/~khavkine/">Igor Khavkine</a>
+                  (Institute of Mathematics, Czech Academy of Sciences)<br>
+                  <a href="https://indico.math.cnrs.fr/event/17995/">[Indico announcement]</a>
+                </td>
+              </tr>
+              <tr>
+                <td class="left">Date to be announced</td>
+                <td class="right">
+                  <b>Session 2</b><br>
+                  Speaker and topic to be announced.
+                </td>
+              </tr>
+              <tr>
+                <td class="left">Date to be announced</td>
+                <td class="right">
+                  <b>Session 3</b><br>
+                  Speaker and topic to be announced.
+                </td>
+              </tr>
+            </table>
+          </div>
+        </main>
+
+        <footer id="footer">
+          <br><br><br>
+          <div style="text-align:right;font-size: xx-small;opacity: 0.6;" class="poweredby">
+            <a href="../../AI/" style="font-size:inherit;white-space:nowrap;">Ai Disclosure</a><br>
+            Copyright &copy;2016<script>new Date().getFullYear()>2016&&document.write("-"+new Date().getFullYear());</script>,
+            &nbsp; Italsing srl. &nbsp; All Rights Reserved.
+          </div>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>
